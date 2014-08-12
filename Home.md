@@ -7,18 +7,21 @@ This wiki will explain the different features of Integration including how devic
 **Glossary of Terms:**
 Normally this is at the back but you will need to know these terms and what they are if you are going to understand what is to come.
 
-**Zadlibs** – the base script that houses the bulk of the commands for Integration.
-**Inventory Item** – One of the two parts to a device. This piece contains the scripts that control the locking and unlocking of the device and the only part to show in your inventory.
-**Rendered Item** – The second part to a device. This contains the Meshes and Textures that will show on the wearer and contains a number of keywords that controls a number of effects but does not show up in the wearers inventory.  It is also referred to the Script Instance item in the Creation Kit.
-**Keywords** – There are a number of types of keywords used in Integration on the different devices. Some will identify what type of device it is while others link it to various functions and effects.
-**DeviceKeyword – Keyword Property** - used in functions to identify what type of device is being manipulated.
+
+**General Terms**
+
+* **Zadlibs** – the base script that houses the bulk of the commands for Integration.
+* **Inventory Item** – One of the two parts to a device. This piece contains the scripts that control the locking and unlocking of the device and the only part to show in your inventory.
+* **Rendered Item** – The second part to a device. This contains the Meshes and Textures that will show on the wearer and contains a number of keywords that controls a number of effects but does not show up in the wearers inventory.  It is also referred to the Script Instance item in the Creation Kit.
+* **Keywords** – There are a number of types of keywords used in Integration on the different devices. Some will identify what type of device it is while others link it to various functions and effects.
+**akActor – Actor Property** - used in the functions to tell who is getting the device placed on or removed from.
 **Device – Armor Property** - used in functions to identify the Inventory item being manipulated.
 **DeviceRendered – Armor Property** - Used in functions to identify the Rendered item being manipulated.
+**DeviceKeyword – Keyword Property** - used in functions to identify what type of device is being manipulated.
 **SkipEvents – bool (true / false)** - used in functions to skip the normal start up or shut down of an item. This command can be used when you want to remove an item and replace it with the same type (ie: belt for belt). Using this in other cases can cause items to not work correctly and possibly break them.
 **SkipMutex – bool (true / false)** - used in functions to skip the check that is done to see if the target is already using the type of device being equipped. Using this can speed up the equipping process but you need to be sure that the target does not already have the type of device on.
 **DestroyDevice – bool (true / false)** - used in removal functions to tell if the device is to be added to the wearers inventory or if it is to be removed completely.
 **EquiporUnequip – bool (true / false)** - used in functions to tell if the device is to be equipped or removed. True will equip the item and false will remove it.
-**akActor – Actor Property** - used in the functions to tell who is getting the device placed on or removed from.
  
 
 **Setup:**
