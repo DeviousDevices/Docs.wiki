@@ -15,7 +15,7 @@ Normally this is at the back but you will need to know these terms and what they
 * **Rendered Item** – The second part to a device. This contains the Meshes and Textures that will show on the wearer and contains a number of keywords that controls a number of effects but does not show up in the wearers inventory.  It is also referred to the Script Instance item in the Creation Kit.
 * **Keywords** – There are a number of types of keywords used in Integration on the different devices. Some will identify what type of device it is while others link it to various functions and effects.
 
-**Paramaters**
+**Function Parameters**
 * **akActor – Actor Property** - used in the functions to tell who is getting the device placed on or removed from.
 * **Device – Armor Property** - used in functions to identify the Inventory item being manipulated.
 * **DeviceRendered – Armor Property** - Used in functions to identify the Rendered item being manipulated.
