@@ -3,7 +3,6 @@ Devious Wiki
 **Introduction:**
 This wiki will explain the different features of Integration including how devices work, setting up your scripts and the commands available as well as how to create your own items and effects. There are some things you will need to know before getting started such as setting up scripts and properties and how to do things in the CK.
 
-
 **Glossary of Terms:**
 Normally this is at the back but you will need to know these terms and what they are if you are going to understand what is to come.
 
