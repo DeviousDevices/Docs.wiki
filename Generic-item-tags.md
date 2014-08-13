@@ -2,7 +2,7 @@ These tags can be used to search items with GetDeviceByTags(). When registering 
 
 The tags should contain the item type, material and color with any other distinguishing features.
 
-## Common tags
+### Common tags
 * metal
 * ebonite
 * padded
