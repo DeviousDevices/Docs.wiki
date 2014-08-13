@@ -52,7 +52,7 @@ Syntax:
 <need info on how to use>
 
 ***
---**_RegisterGenericDevice_**-- Registers a generic device to be used with tag and random item searches. If you have any items to include, the registration is best done in your mods version update scripts. If your item has been registered before, registering it again will overwrite any old tags, so they can be changed if needed.
+--**_RegisterGenericDevice_**-- Registers a generic device to be used with [tag](https://github.com/DeviousDevices/Docs/wiki/Generic-item-tags) and random item searches. If you have any items to include, the registration is best done in your mods version update scripts. If your item has been registered before, registering it again will overwrite any old tags, so they can be changed if needed.
 
 
 Usage:
@@ -73,7 +73,7 @@ Usage:
 `GetGenericDeviceByKeyword(zad_DeviousBelt)` - Returns any generic chastity belt
 
 ***
---**_GetDeviceByTags_**-- Returns a random device with the given keyword and given tags.
+--**_GetDeviceByTags_**-- Returns a random device with the given keyword and given [tags](https://github.com/DeviousDevices/Docs/wiki/Generic-item-tags).
 
 
 Usage:
@@ -98,7 +98,7 @@ Example usage:
 
 Usage:
 
-`HasTag(Armor device, String tag)` Return `true` if the given tag was found on the item. `False` otherwise.
+`HasTag(Armor device, String tag)` Return `true` if the given [tag](https://github.com/DeviousDevices/Docs/wiki/Generic-item-tags) was found on the item. `False` otherwise.
 
 Params:
 * `Armor device` - Inventory item to check for the tag
