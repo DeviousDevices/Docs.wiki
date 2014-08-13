@@ -2,7 +2,7 @@
 There are 3 basic functions for adding and removing devices, one for standard items and two for custom ones. The various settings and what they refer to are explained in the glossary.
 
 
-**_ManipulateDevice_** – this function is used to add or remove a standard device and handles some of the settings automatically and will likely be the command you will use the most.
+--**_ManipulateDevice_** – this function is used to add or remove a standard device and handles some of the settings automatically and will likely be the command you will use the most.
 
 Syntax: 
 **libs.ManipulateDevice(akActor, Device, EquiporUnequip, skipevents<uses false by default>)**
@@ -13,7 +13,7 @@ By adding the libs. in front of the beltpadded we were able to use the armor pro
 
 
 
-**_EquipDevice_** and **_RemoveDevice_** – these functions are used to equip or remove custom devices from someone. ManipulateDevice refers to these functions but will look up some of the information for you.
+--**_EquipDevice_** and **_RemoveDevice_** – these functions are used to equip or remove custom devices from someone. ManipulateDevice refers to these functions but will look up some of the information for you.
 
 Syntax:
 **Libs.EquipDevice(akActor,  Device,  DeviceRendered,  DeviceKeyword,  SkipEvents)**   or
