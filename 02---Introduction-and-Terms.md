@@ -21,7 +21,7 @@ Normally this is at the back but you will need to know these terms and what they
 * **DeviceRendered – Armor Property** - Used in functions to identify the Rendered item being manipulated.
 * **DeviceKeyword – Keyword Property** - used in functions to identify what type of device is being manipulated.
 * **SkipEvents – bool (true / false)** - used in functions to skip the normal start up or shut down of an item. This command can be used when you want to remove an item and replace it with the same type (ie: belt for belt). Using this in other cases can cause items to not work correctly and possibly break them.
-* **SkipMutex – bool (true / false)** - used in functions to skip the check that is done to see if the target is already using the type of device being equipped. Using this can speed up the equipping process but you need to be sure that the target does not already have the type of device on.
+* **SkipMutex – bool (true / false)** - used in functions to skip the logic that ensures that devices are equipped sequentially. This will dramatically speed up the equippall of devices, though introduces a potential race condition; When using this parameter, you must ensure that you are not simultaneously equipping devices which conflict with eachother.
 * **DestroyDevice – bool (true / false)** - used in removal functions to tell if the device is to be added to the wearers inventory or if it is to be removed completely.
 * **EquiporUnequip – bool (true / false)** - used in functions to tell if the device is to be equipped or removed. True will equip the item and false will remove it.
  
