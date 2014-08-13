@@ -1,4 +1,4 @@
-**Setup:**
+---**Setup**---
 
 To begin making mods utilizing the Integration framework there are a few things you need to do to prepare first.
 
