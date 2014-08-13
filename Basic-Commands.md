@@ -22,7 +22,7 @@ Function RemoveDevice(actor akActor, armor deviceInventory, armor deviceRendered
 ```
 These functions are used to equip or remove custom devices from an actor. ManipulateDevice refers to these functions but will look up some of the information for you.
 
-Where the basic ManipulateDevice function could equip a device with just the Inventory Item as there are a number of things set up in Integration to allow the command to look up the required information, since these are more for custom items they have to be identified in the function. You will need to have the armor properties for the **Device** and **DeviceRendered** set up in your script so it will know what items it needs to add. **DeviceKeyword** can still be called with libs.<DeviceKeyword> or you can set it up as a property just make sure the keyword used is for the same device type.
+Where the basic ManipulateDevice function could equip a device with just the Inventory Item as there are a number of things set up in Integration to allow the command to look up the required information, since these are more for custom items they have to be identified in the function. You will need to have the armor properties for the [Device](https://github.com/DeviousDevices/Docs/Wiki/Creating-a-new-device/#Device) and [DeviceRendered](https://github.com/DeviousDevices/Docs/Wiki/Creating-a-new-device/#DeviceRendered) set up in your script so it will know what items it needs to add. [DeviceKeyword](https://github.com/DeviousDevices/Docs/Wiki/Creating-a-new-device/#Keyword) can still be called with libs.<DeviceKeyword> or you can set it up as a property just make sure the keyword used is for the same device type.
 
 ---**Things to Note**---
 
