@@ -1,0 +1,1 @@
+[EquipDevice](https://github.com/DeviousDevices/Docs/wiki/EquipDevice/)
