@@ -14,4 +14,4 @@ If you're new to Devious Devices, the following pages will be of interest to you
 
 
 ### Experienced Users ###
-If you're already familiar with the basics of developing a mod utilizing Devious Devices, you will likely find the [API Reference](../API-Reference/) to be useful.
+If you're already familiar with the basics of developing a mod utilizing Devious Devices, you will likely find the [API Reference](API-Reference/) to be useful.
