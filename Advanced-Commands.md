@@ -98,7 +98,7 @@ Example usage:
 
 Usage:
 
-`HasTag(Armor device, String tag)` Return `true` if the given [tag](https://github.com/DeviousDevices/Docs/wiki/Generic-item-tags) was found on the item. `False` otherwise.
+`HasTag(Armor device, String tag)` Return `true` if the given [tag](Generic-item-tags/) was found on the item. `False` otherwise.
 
 Params:
 * `Armor device` - Inventory item to check for the tag
