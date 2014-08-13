@@ -3,13 +3,13 @@ There are 3 basic functions for adding and removing devices, one for standard it
 
 
 ## <a name="ManipulateDevice">ManipulateDevice</a>##
-```
+```javascript
 Function ManipulateDevice(actor akActor, armor device, bool equipOrUnequip, bool skipEvents = false)
 ```
 This function is a wrapper around EquipDevice / RemoveDevice, and is intended to be used to add or remove a standard (Non-custom) device to akActor. This function handles several parameters automatically, and will likely be the command you will use the most.
 
 ### Example Usage: ###
-```
+```javascript
 ; If you wanted to equip a padded belt on a target (property set as Wearer) it would look like this:
 libs.ManipulateDevice(Wearer,  libs.beltpadded,  True)
 ```
@@ -17,7 +17,7 @@ By adding the libs. in front of the beltpadded we were able to use the armor pro
 
 
 ##<a name="EquipDevice">EquipDevice</a> and <a name="RemoveDevice">RemoveDevice</a>##
-```
+```javascript
 Function EquipDevice(actor akActor, armor deviceInventory, armor deviceRendered, keyword zad_DeviousDevice, bool skipEvents=false, bool skipMutex=false)
 Function RemoveDevice(actor akActor, armor deviceInventory, armor deviceRendered, keyword zad_DeviousDevice, bool destroyDevice=false, bool skipEvents=false, bool skipMutex=false)
 ```
