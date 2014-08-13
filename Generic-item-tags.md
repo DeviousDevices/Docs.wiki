@@ -1,5 +1,6 @@
-These tags can be used to search items with GetDeviceByTags(). When registering your own items, use tags already in use when possible to make your items easier to find.
+These tags can be used to search items with GetDeviceByTags(). When using the tags with different functions, they are given as a single parameter in a comma separated list. For example, you could use "leather,red" when fetching red leather gags.
 
+When registering your own items, use tags already in use when possible to make your items easier to find.
 The tags should contain the item type, material and color with any other distinguishing features.
 
 ### Common tags
