@@ -52,6 +52,18 @@ Syntax:
 <need info on how to use>
 
 ***
+--**_RegisterGenericDevice_**-- Registers a generic device to be used with tag and random item searches. If you have any items to include, the registration is best done in your mods version update scripts. If your item has been registered before, registering it again will overwrite any old tags, so they can be changed if needed.
+
+
+Usage:
+
+`RegisterGenericDevice(Armor inventoryDevice, String tags)`
+
+Params:
+
+* `Armor inventoryDevice` - the inventory item to register
+* `String tags` - comma separated list of tags to include with the item
+***
 
 --**_GetGenericDeviceByKeyword_**-- Returns a random device with the given keyword. The returned device can be from any mod that has registered its devices and the device is safe to manipulate with the generic functions.
 
