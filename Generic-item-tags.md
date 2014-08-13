@@ -10,6 +10,7 @@ The tags should contain the item type, material and color with any other disting
 * black
 * white
 * red
+* blocking - blocks the use of normal armor in the same slot
 
 ### Belts
 * belt
@@ -27,7 +28,7 @@ The tags should contain the item type, material and color with any other disting
 
 ### Collars
 * collar
-* short
+* short - "normal" collars
 * posture
 * harness
 
@@ -56,3 +57,6 @@ The tags should contain the item type, material and color with any other disting
 * piercing
 * nipple
 * vaginal
+
+### Boots
+* boots
