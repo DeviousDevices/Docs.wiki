@@ -6,7 +6,7 @@ The tags should contain the item type, material and color with any other disting
 ### Common tags
 * metal
 * ebonite
-* padded
+* padded - "color" of the default metal items
 * leather
 * black
 * white
