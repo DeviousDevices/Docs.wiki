@@ -11,6 +11,7 @@ If you're new to Devious Devices, the following pages will be of interest to you
 2. [Setting up your Development Environment](Setting-up-your-Development-Environment)
 3. [Basic Commands](Basic-Commands)
 4. [Generic Device Functions](Generic-Device-Functions)
+5. [Randomly Selecting Devices](Randomly-Selecting-Devices)
 
 ### Experienced Users ###
 If you're already familiar with the basics of developing a mod utilizing Devious Devices, you will likely find the [API Reference](API-Reference/) to be useful.
