@@ -34,3 +34,5 @@ Chastity Bras / Piercings | 56 | Yes
 Unused | 57 | No
 Harnesses / Corsets | 58 | Yes
 Cuffs (Arms) / Armbinders | 59 | Yes
+Miscellaneous (Dual Sheath Redux, etc) | 60 | No
+Miscellaneous (Special Effects / etc) | 61 | No
