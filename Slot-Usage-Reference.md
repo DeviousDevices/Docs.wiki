@@ -26,7 +26,7 @@ Plugs (Anal) | 48 | Yes
 Chastity Belts | 49 | Yes
 Device Hider | 50 | Yes
 Vaginal Piercings | 51 | Yes
-SoS | 52 | No
+Schlongs of Skyrim | 52 | No
 Cuffs (Legs) | 53 | Yes
 Plugs (Vaginal) | 54 | Yes
 Blindfolds | 55 | Yes
@@ -34,5 +34,5 @@ Chastity Bras / Piercings | 56 | Yes
 Unused | 57 | No
 Harnesses / Corsets | 58 | Yes
 Cuffs (Arms) / Armbinders | 59 | Yes
-Miscellaneous (Dual Sheath Redux, etc) | 60 | No
+Miscellaneous (Dual Sheath Redux, Estrus, etc) | 60 | No
 Miscellaneous (Special Effects / etc) | 61 | No
