@@ -1,4 +1,6 @@
+* [ActorOrgasm](Special-Effect-Functions#ActorOrgasm) - Causes a given actor to have an Orgasm.
 * [AddToDisableDialogueFaction](Dialogue-Management-Functions#AddToDisableDialogueFaction) - Add an actor to the disable-dialogue faction.
+* [EdgeActor](Special-Effect-Functions#EdgeActor) - Edges a given actor.
 * [EquipDevice](Basic-Commands#EquipDevice) - Equip a given device on an actor.
 * [GetWornDevice](Generic-Device-Functions#GetWornDevice) - Look up the currently equipped device on an actor.
 * [GetWornDeviceFuzzyMatch](Generic-Device-Functions#GetWornDeviceFuzzyMatch) - Look up device based on rendered device keywords.
@@ -17,3 +19,4 @@
 * [RemoveDevice](Basic-Commands#RemoveDevice) - Remove a given device from an actor.
 * [RemoveFromDisableDialogueFaction](Dialogue-Management-Functions#RemoveFromDisableDialogueFaction) - Remove an actor from the disable-dialogue faction.
 * [SetAnimating](Animation-Control-Functions#SetAnimating) - Control whether DD animations will play for a given actor.
+* [VibrateEffect](Special-Effect-Functions#VibrateEffect) - Starts a vibration event for a given actor.
