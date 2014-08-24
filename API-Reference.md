@@ -9,9 +9,11 @@
 * [GetRenderedDevice](Generic-Device-Functions#GetRenderedDevice) - Returns a device's associated RenderedDevice.
 * [HasTag](Randomly-Selecting-Devices#HasTag) - Checks if the given item has the given tag on it, returns true if the tag was found.
 * [HasTags](Randomly-Selecting-Devices#HasTags) - Checks if the given item has the given tags on it, returns true or false.
+* [IsAnimating](Animation-Control-Functions#IsAnimating) - Check to see if an actor is currently animating.
 * [ManipulateDevice](Basic-Commands#ManipulateDevice) - Shorthand for Equip/Remove on Non-Custom Devices.
 * [ManipulateGenericDevice](Generic-Device-Functions#ManipulateGenericDevice) - Operate on devices without knowing their renderedDevice / keyword.
 * [ManipulateGenericDeviceByKeyword](Generic-Device-Functions#ManipulateGenericDeviceByKeyword) - Operate on devices without knowing anything more than the associated keyword.
 * [RegisterGenericDevice](Randomly-Selecting-Devices#RegisterGenericDevice) - Registers a generic device, so that it may be selected randomly by other mods.
 * [RemoveDevice](Basic-Commands#RemoveDevice) - Remove a given device from an actor.
 * [RemoveFromDisableDialogueFaction](Dialogue-Management-Functions#RemoveFromDisableDialogueFaction) - Remove an actor from the disable-dialogue faction.
+* [SetAnimating](Animation-Control-Functions#SetAnimating) - Control whether DD animations will play for a given actor.
