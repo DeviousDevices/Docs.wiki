@@ -7,7 +7,7 @@ Used by | Slot | Used by DD?
 Head | 30 | No
 Hair | 31 | No
 Body - Full | 32 | No
-Hands / Armbinder | 33 | Yes
+Hands / Gloves / Armbinder | 33 | Yes
 Forearms | 34 | No
 Amulet | 35 | No
 Ring | 36 | No
