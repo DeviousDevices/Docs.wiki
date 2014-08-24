@@ -7,7 +7,7 @@ Used by | Slot | Used by DD?
 Head | 30 | No
 Hair | 31 | No
 Body - Full | 32 | No
-Hands | 33 | No
+Hands / Armbinder | 33 | Yes
 Forearms | 34 | No
 Amulet | 35 | No
 Ring | 36 | No
@@ -33,6 +33,6 @@ Blindfolds | 55 | Yes
 Chastity Bras / Piercings | 56 | Yes
 Unused | 57 | No
 Harnesses / Corsets | 58 | Yes
-Cuffs (Arms) / Armbinders | 59 | Yes
+Cuffs (Arms) [ Covered by the Armbinder ] | 59 | Yes
 Miscellaneous (Dual Sheath Redux, Estrus, etc) | 60 | No
 Miscellaneous (Special Effects / etc) | 61 | No
