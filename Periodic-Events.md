@@ -1,4 +1,4 @@
-So, I overhauled the Events system today: You can now supply periodic events, that will be executed alongside DD's via the same staggered system (To avoid too many events from spamming the player, the system does (and always has) stagger events depending on how many there are, and what the current update interval is). Furthermore, these events will automatically be included in the MCM menu.
+The following is an API for creating periodic events, that will be executed alongside DD's via the same staggered system (To avoid too many events from spamming the player, the system staggers events depending on how many there are, and what the current update interval is). Furthermore, these events will automatically be included in the MCM menu, so that the player may control their probability for occurance.
 
 Each new event requires a new script that extends either zadBaseEvent, or zadBaseLinkedEvent. The former is a standard event. The latter will automatically be called when any other linked event is called. This is used for the moment for Cursed plugs and the like (If mana drain procs on the plug, it will also vibrate). 
 
