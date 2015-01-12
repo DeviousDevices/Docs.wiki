@@ -29,7 +29,7 @@ zadLibs Property libs Auto
 
 Function OnEquippedPre(actor akActor, bool silent=false)
 	if !silent
-		libs.NotifyActor(GetMessageName(akActor)+" equipped my custom collar!", akActor, true)
+		libs.NotifyActor(GetMessageName(akActor)+" is about to equip my custom collar!", akActor, true)
 	EndIf
 EndFunction
 
