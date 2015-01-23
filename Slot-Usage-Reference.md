@@ -15,17 +15,17 @@ Feet | 37 | No
 Calves | 38 | No
 Shield | 39 | No
 Tail | 40 | No
-Long Hair | 41 | No
+Long Hair / Device Hider | 41 | No
 Circlet | 42 | No
 Ears | 43 | No
 Gags | 44 | Yes
 Collars | 45 | Yes
-Unused (Commonly Cloaks) | 46 | No
+Yokes / Armbinder (And Cloaks) | 46 | No
 Unused (Commonly Backpacks) | 47 | No
 Plugs (Anal) | 48 | Yes
 Chastity Belts | 49 | Yes
-Device Hider | 50 | Yes
-Vaginal Piercings | 51 | Yes
+Vaginal Piercings | 50 | Yes
+Nipple Piercings | 51 | Yes
 Schlongs of Skyrim | 52 | No
 Cuffs (Legs) | 53 | Yes
 Plugs (Vaginal) | 54 | Yes
