@@ -7,7 +7,7 @@ Used by | Slot | Used by DD?
 Head | 30 | No
 Hair | 31 | No
 Body - Full | 32 | No
-Hands / Gloves / Armbinder | 33 | Yes
+Hands / Gloves | 33 | No
 Forearms | 34 | No
 Amulet | 35 | No
 Ring | 36 | No
@@ -15,12 +15,12 @@ Feet | 37 | No
 Calves | 38 | No
 Shield | 39 | No
 Tail | 40 | No
-Long Hair / Device Hider | 41 | No
+Long Hair / Device Hider | 41 | Yes
 Circlet | 42 | No
 Ears | 43 | No
 Gags | 44 | Yes
 Collars | 45 | Yes
-Yokes / Armbinder (And Cloaks) | 46 | No
+Yokes / Armbinder (And Cloaks) | 46 | Yes
 Unused (Commonly Backpacks) | 47 | No
 Plugs (Anal) | 48 | Yes
 Chastity Belts | 49 | Yes
