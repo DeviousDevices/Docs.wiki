@@ -25,12 +25,12 @@ Unused (Commonly Backpacks) | 47 | No
 Plugs (Anal) | 48 | Yes
 Chastity Belts | 49 | Yes
 Vaginal Piercings | 50 | Yes
-Nipple Piercings | 51 | Yes
+Nipple Piercings [Hidden by Body Armor and Bras by default] | 51 | Yes
 Schlongs of Skyrim | 52 | No
 Cuffs (Legs) | 53 | Yes
 Plugs (Vaginal) | 54 | Yes
 Blindfolds | 55 | Yes
-Chastity Bras / Piercings [Hidden by Body Armor by default]| 56 | Yes
+Chastity Bras [Hidden by Body Armor by default]| 56 | Yes
 Unused | 57 | No
 Harnesses / Corsets | 58 | Yes
 Cuffs (Arms) [ Covered by the Armbinder ] | 59 | Yes
